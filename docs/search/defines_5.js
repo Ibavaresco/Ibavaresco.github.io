@@ -1,0 +1,21 @@
+var searchData=
+[
+  ['s_5falltrim_0',['s_alltrim',['../s__string_8h.html#ac502c7e8ad8972bb49627eba5f03fa77',1,'s_string.h']]],
+  ['s_5falltrim_5fc_1',['s_alltrim_c',['../s__string_8h.html#afd4fe350c8d6b8b306409fec179d72aa',1,'s_string.h']]],
+  ['s_5falltrim_5fs_2',['s_alltrim_s',['../s__string_8h.html#af5c75ef7955a23164e542898f5000134',1,'s_string.h']]],
+  ['s_5fltrim_3',['s_ltrim',['../s__string_8h.html#ad3a768c8bcd97db72947af810752ef4a',1,'s_string.h']]],
+  ['s_5frtrim_4',['s_rtrim',['../s__string_8h.html#aee15b3090c2506f3f46d75e87a975555',1,'s_string.h']]],
+  ['s_5fstatus_5finvalid_5fparameter_5',['S_STATUS_INVALID_PARAMETER',['../s__string_8h.html#aa3e837ed55ff788efa6b6df83761e399',1,'s_string.h']]],
+  ['s_5fstatus_5finvalid_5fs_5fstring_6',['S_STATUS_INVALID_S_STRING',['../s__string_8h.html#ac3848afcf28c7adf2163740750594f68',1,'s_string.h']]],
+  ['s_5fstatus_5fs_5fstring_5flocked_7',['S_STATUS_S_STRING_LOCKED',['../s__string_8h.html#ae2a7f7a8c7f272fdaea9843ead6619e8',1,'s_string.h']]],
+  ['s_5fstrlwr_8',['s_strlwr',['../s__string_8h.html#a56a6bbd2ae05ee9430fa7e7211ef6000',1,'s_string.h']]],
+  ['s_5fstrupr_9',['s_strupr',['../s__string_8h.html#a0126745a58d6946fa2645e9df3c3bdf3',1,'s_string.h']]],
+  ['small_5flimit_10',['SMALL_LIMIT',['../s__string_8h.html#a606dce1b1d94811cd2c7cf8d0a0106ba',1,'s_string.h']]],
+  ['static_5fconst_5fs_5fstring_5fc_11',['static_const_s_string_c',['../s__string_8h.html#a8a536b11770ea94653030a2a9645926c',1,'s_string.h']]],
+  ['static_5fdynamic_5fs_5fstring_12',['static_dynamic_s_string',['../s__string_8h.html#ab9bff00df654bd6a95256e98ca47a036',1,'s_string.h']]],
+  ['static_5fs_5fstring_13',['static_s_string',['../s__string_8h.html#a8ea8186ec3acde62acb208e02f825c39',1,'s_string.h']]],
+  ['static_5fs_5fstring_5farray_14',['static_s_string_array',['../s__string_8h.html#af6310be246029360655615b77dd4e8eb',1,'s_string.h']]],
+  ['static_5fs_5fstring_5fc_15',['static_s_string_c',['../s__string_8h.html#a78104074b15c54467270a3fc433d45f6',1,'s_string.h']]],
+  ['static_5fthreadsafe_5fs_5fstring_16',['static_threadsafe_s_string',['../s__string_8h.html#af835617bcb1754d59a85310365471375',1,'s_string.h']]],
+  ['static_5fthreadsafe_5fs_5fstring_5fc_17',['static_threadsafe_s_string_c',['../s__string_8h.html#a9e79593ce63ae76921fa638cd50dfbe0',1,'s_string.h']]]
+];
