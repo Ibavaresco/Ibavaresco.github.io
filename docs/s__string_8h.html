@@ -213,11 +213,11 @@ Functions</h2></td></tr>
 <tr class="memitem:aae305eaedd992570b8e753f7fb379024" id="r_aae305eaedd992570b8e753f7fb379024"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#aae305eaedd992570b8e753f7fb379024">s_strlock</a> (const <a class="el" href="#a43f20bc95cdaf8be6e4414d25763819e">s_string_t</a> *str)</td></tr>
 <tr class="memdesc:aae305eaedd992570b8e753f7fb379024"><td class="mdescLeft">&#160;</td><td class="mdescRight">Locks a thread-safe s_string so it can be manipulated safely by the calling thread.  <br /></td></tr>
 <tr class="memitem:a822bbacc9a141602e79fabfa7752a914" id="r_a822bbacc9a141602e79fabfa7752a914"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a822bbacc9a141602e79fabfa7752a914">s_strunlock</a> (const <a class="el" href="#a43f20bc95cdaf8be6e4414d25763819e">s_string_t</a> *str, int status)</td></tr>
-<tr class="memdesc:a822bbacc9a141602e79fabfa7752a914"><td class="mdescLeft">&#160;</td><td class="mdescRight">Unlocks a thread-safe s_string that is locked by a previous call to function '<b>s_strlock</b>'.  <br /></td></tr>
+<tr class="memdesc:a822bbacc9a141602e79fabfa7752a914"><td class="mdescLeft">&#160;</td><td class="mdescRight">Unlocks a thread-safe s_string that is locked by a previous call to function '<b><a class="el" href="#aae305eaedd992570b8e753f7fb379024" title="Locks a thread-safe s_string so it can be manipulated safely by the calling thread.">s_strlock</a></b>'.  <br /></td></tr>
 <tr class="memitem:a96448bd5235c36baef33a071bab6092d" id="r_a96448bd5235c36baef33a071bab6092d"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a96448bd5235c36baef33a071bab6092d">s_strlock2</a> (const <a class="el" href="#a43f20bc95cdaf8be6e4414d25763819e">s_string_t</a> *restrict str1, const <a class="el" href="#a43f20bc95cdaf8be6e4414d25763819e">s_string_t</a> *restrict str2)</td></tr>
 <tr class="memdesc:a96448bd5235c36baef33a071bab6092d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Locks simultaneously two thread-safe s_strings so they can be manipulated safely by the calling thread.  <br /></td></tr>
 <tr class="memitem:aaae20afdb3339b456185142d9f53f09a" id="r_aaae20afdb3339b456185142d9f53f09a"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#aaae20afdb3339b456185142d9f53f09a">s_strunlock2</a> (const <a class="el" href="#a43f20bc95cdaf8be6e4414d25763819e">s_string_t</a> *restrict str1, const <a class="el" href="#a43f20bc95cdaf8be6e4414d25763819e">s_string_t</a> *restrict str2, int status)</td></tr>
-<tr class="memdesc:aaae20afdb3339b456185142d9f53f09a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Unlocks two thread-safe s_strings that are locked by a previous call to function '<b>s_strlock2</b>'.  <br /></td></tr>
+<tr class="memdesc:aaae20afdb3339b456185142d9f53f09a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Unlocks two thread-safe s_strings that are locked by a previous call to function '<b><a class="el" href="#a96448bd5235c36baef33a071bab6092d" title="Locks simultaneously two thread-safe s_strings so they can be manipulated safely by the calling threa...">s_strlock2</a></b>'.  <br /></td></tr>
 <tr class="memitem:ab93d17c79b7cf42cd5b0b34e82603b1c" id="r_ab93d17c79b7cf42cd5b0b34e82603b1c"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#ab93d17c79b7cf42cd5b0b34e82603b1c">s_isvalid</a> (const <a class="el" href="#a43f20bc95cdaf8be6e4414d25763819e">s_string_t</a> *str)</td></tr>
 <tr class="memdesc:ab93d17c79b7cf42cd5b0b34e82603b1c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns non-zero if <em class="arg">'<b>str</b>'</em> points to a valid s_string.  <br /></td></tr>
 <tr class="memitem:a723ecf883dfde99b3626755bad8a3bbf" id="r_a723ecf883dfde99b3626755bad8a3bbf"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a723ecf883dfde99b3626755bad8a3bbf">s_isreadonly</a> (const <a class="el" href="#a43f20bc95cdaf8be6e4414d25763819e">s_string_t</a> *str)</td></tr>
@@ -229,7 +229,7 @@ Functions</h2></td></tr>
 <tr class="memitem:a06d297c36acdf977ff4c3ed13de05fef" id="r_a06d297c36acdf977ff4c3ed13de05fef"><td class="memItemLeft">ssize_t&#160;</td><td class="memItemRight"><a class="el" href="#a06d297c36acdf977ff4c3ed13de05fef">s_strmaxlen</a> (const <a class="el" href="#a43f20bc95cdaf8be6e4414d25763819e">s_string_t</a> *str)</td></tr>
 <tr class="memdesc:a06d297c36acdf977ff4c3ed13de05fef"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the maximum number of characters that the s_string <em class="arg">'<b>str</b>'</em> can hold.  <br /></td></tr>
 <tr class="memitem:a9cccbb621bd570d04e6bcf43f7cb1811" id="r_a9cccbb621bd570d04e6bcf43f7cb1811"><td class="memItemLeft">ssize_t&#160;</td><td class="memItemRight"><a class="el" href="#a9cccbb621bd570d04e6bcf43f7cb1811">s_stralloclen</a> (const <a class="el" href="#a43f20bc95cdaf8be6e4414d25763819e">s_string_t</a> *str)</td></tr>
-<tr class="memdesc:a9cccbb621bd570d04e6bcf43f7cb1811"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the maximum number of characters that the s_string <em class="arg">'<b>str</b>'</em> can hold.  <br /></td></tr>
+<tr class="memdesc:a9cccbb621bd570d04e6bcf43f7cb1811"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the number of characters that are currently allocated to s_string <em class="arg">'<b>str</b>'</em>.  <br /></td></tr>
 <tr class="memitem:afeebe437d72d183d5e94fd402a00081d" id="r_afeebe437d72d183d5e94fd402a00081d"><td class="memItemLeft">ssize_t&#160;</td><td class="memItemRight"><a class="el" href="#afeebe437d72d183d5e94fd402a00081d">s_strlen</a> (const <a class="el" href="#a43f20bc95cdaf8be6e4414d25763819e">s_string_t</a> *str)</td></tr>
 <tr class="memdesc:afeebe437d72d183d5e94fd402a00081d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the number of characters that the s_string <em class="arg">'<b>str</b>'</em> is currently holding.  <br /></td></tr>
 <tr class="memitem:a267def5de183d2a8b31940a35fd366be" id="r_a267def5de183d2a8b31940a35fd366be"><td class="memItemLeft">ssize_t&#160;</td><td class="memItemRight"><a class="el" href="#a267def5de183d2a8b31940a35fd366be">s_strllen</a> (const <a class="el" href="#a43f20bc95cdaf8be6e4414d25763819e">s_string_t</a> *restrict str, ssize_t max)</td></tr>
@@ -1885,11 +1885,12 @@ s_alltrim
 </div><div class="memdoc">
 
 <p>Returns a 'const char*' pointer to the C-string that holds the characters in s_string <em class="arg">'<b>str</b>'</em>, starting at index <em class="arg">'<b>start</b>'</em>. This pointer can be passed to the standard C library functions. </p>
-<p>If '<b>str</b>' is a thread-safe s_string, then it must be locked prior to the call to '<b>s_constcstr</b>', otherwise the function will return a pointer to an empty string.</p>
+<p>If '<b>str</b>' is a thread-safe s_string, then it must be locked prior to the call to '<b><a class="el" href="#a53fd1fdf21d9bb60101c74e35e77dccc" title="Returns a &#39;const char*&#39; pointer to the C-string that holds the characters in s_string &#39;str&#39;,...">s_constcstr</a></b>', otherwise the function will return a pointer to an empty string.</p>
+<p>Any operation that change the length of '<b>str</b>' can invalidate the pointer supplied by a previous call to '<b>s_constcstr</b>', specially if '<b>str</b>' is a dynamic s_string, in which case even the start address of the s_string can be changed.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">str</td><td>Pointer to the s_string.</td></tr>
-    <tr><td class="paramname">start</td><td>Index of the first characters of <em class="arg">'<b>str</b>'</em> that the pointer will point.</td></tr>
+    <tr><td class="paramname">start</td><td>Index of the first characters of <em class="arg">'<b>str</b>'</em> that the pointer will point to.</td></tr>
   </table>
   </dd>
 </dl>
@@ -3830,14 +3831,14 @@ s_rtrim
   <table class="params">
     <tr><td class="paramname">dst</td><td>Pointer to the s_string that will receive the result.</td></tr>
     <tr><td class="paramname">dststart</td><td>is the index in <em class="arg">'<b>dst</b>'</em> at which the result will begin to be stored. If <em class="arg">'<b>dststart</b>'</em> is negative, it is counted backwards from one character after the current end of <em class="arg">'<b>dst</b>'</em>. -1 will make the result be appended to the original contents of <em class="arg">'<b>dst</b>'</em>.</td></tr>
-    <tr><td class="paramname">filler</td><td>Character to be used to fill the gap between the current end of <em class="arg">'<b>dst</b>'</em> and <em class="arg">'<b>dststart</b>'</em>, in case <em class="arg">'<b>dststart</b>'</em> is beyond the current end of <em class="arg">'<b>dst</b>'</em>. If <em class="arg">'<b>filler</b>'</em> is '\0' and <em class="arg">'<b>dststart</b>'</em> is beyond the end of <em class="arg">'<b>dst</b>'</em>, <em class="arg">'<b>s_sprintf</b>'</em> will not produce a result and will not change <em class="arg">'<b>dst</b>'</em>.</td></tr>
+    <tr><td class="paramname">filler</td><td>Character to be used to fill the gap between the current end of <em class="arg">'<b>dst</b>'</em> and <em class="arg">'<b>dststart</b>'</em>, in case <em class="arg">'<b>dststart</b>'</em> is beyond the current end of <em class="arg">'<b>dst</b>'</em>. If <em class="arg">'<b>filler</b>'</em> is '\0' and <em class="arg">'<b>dststart</b>'</em> is beyond the end of <em class="arg">'<b>dst</b>'</em>, <em class="arg">'<b><a class="el" href="#ad468f1874e80c45cd6f48cc408c769de" title="Formats a series of characters and values and stores the result in the s_string &#39;dst&#39;.">s_sprintf</a></b>'</em> will not produce a result and will not change <em class="arg">'<b>dst</b>'</em>.</td></tr>
     <tr><td class="paramname">fmt</td><td>s_string with the formatting string following the same rules of '*printf' functions.</td></tr>
     <tr><td class="paramname">fmtstart</td><td>Index in <em class="arg">'<b>fmt</b>'</em> where the effective formatting wil start.</td></tr>
     <tr><td class="paramname">...</td><td>Optional parameters with values to be formatted.</td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section return"><dt>Returns</dt><dd>The number of characters stored in <em class="arg">'<b>dst</b>'</em> or a negative number in case of error. <em class="arg">'<b>s_sprintf_c</b>'</em> will not store in <em class="arg">'<b>dst</b>'</em> more characters than it can hold. </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>The number of characters stored in <em class="arg">'<b>dst</b>'</em> or a negative number in case of error. <em class="arg">'<b><a class="el" href="#af97bf3129b6e010581aff643ac004b9d" title="Formats a series of characters and values and stores the result in the s_string &#39;dst&#39;.">s_sprintf_c</a></b>'</em> will not store in <em class="arg">'<b>dst</b>'</em> more characters than it can hold. </dd></dl>
 
 </div>
 </div>
@@ -3880,13 +3881,13 @@ s_rtrim
   <table class="params">
     <tr><td class="paramname">dst</td><td>Pointer to the s_string that will receive the result.</td></tr>
     <tr><td class="paramname">dststart</td><td>is the index in <em class="arg">'<b>dst</b>'</em> at which the result will begin to be stored. If <em class="arg">'<b>dststart</b>'</em> is negative, it is counted backwards from one character after the current end of <em class="arg">'<b>dst</b>'</em>. -1 will make the result be appended to the original contents of <em class="arg">'<b>dst</b>'</em>.</td></tr>
-    <tr><td class="paramname">filler</td><td>Character to be used to fill the gap between the current end of <em class="arg">'<b>dst</b>'</em> and <em class="arg">'<b>dststart</b>'</em>, in case <em class="arg">'<b>dststart</b>'</em> is beyond the current end of <em class="arg">'<b>dst</b>'</em>. If <em class="arg">'<b>filler</b>'</em> is '\0' and <em class="arg">'<b>dststart</b>'</em> is beyond the end of <em class="arg">'<b>dst</b>'</em>, <em class="arg">'<b>s_sprintf_c</b>'</em> will not produce a result and will not change <em class="arg">'<b>dst</b>'</em>.</td></tr>
+    <tr><td class="paramname">filler</td><td>Character to be used to fill the gap between the current end of <em class="arg">'<b>dst</b>'</em> and <em class="arg">'<b>dststart</b>'</em>, in case <em class="arg">'<b>dststart</b>'</em> is beyond the current end of <em class="arg">'<b>dst</b>'</em>. If <em class="arg">'<b>filler</b>'</em> is '\0' and <em class="arg">'<b>dststart</b>'</em> is beyond the end of <em class="arg">'<b>dst</b>'</em>, <em class="arg">'<b><a class="el" href="#af97bf3129b6e010581aff643ac004b9d" title="Formats a series of characters and values and stores the result in the s_string &#39;dst&#39;.">s_sprintf_c</a></b>'</em> will not produce a result and will not change <em class="arg">'<b>dst</b>'</em>.</td></tr>
     <tr><td class="paramname">fmt</td><td>C-string with the formatting string following the same rules of '*printf' functions.</td></tr>
     <tr><td class="paramname">...</td><td>Optional parameters with values to be formatted.</td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section return"><dt>Returns</dt><dd>The number of characters stored in <em class="arg">'<b>dst</b>'</em> or a negative number in case of error. <em class="arg">'<b>s_sprintf_c</b>'</em> will not store in <em class="arg">'<b>dst</b>'</em> more characters than it can hold. </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>The number of characters stored in <em class="arg">'<b>dst</b>'</em> or a negative number in case of error. <em class="arg">'<b><a class="el" href="#af97bf3129b6e010581aff643ac004b9d" title="Formats a series of characters and values and stores the result in the s_string &#39;dst&#39;.">s_sprintf_c</a></b>'</em> will not store in <em class="arg">'<b>dst</b>'</em> more characters than it can hold. </dd></dl>
 
 </div>
 </div>
@@ -3979,15 +3980,15 @@ Here is the call graph for this function:</div>
       </table>
 </div><div class="memdoc">
 
-<p>Returns the maximum number of characters that the s_string <em class="arg">'<b>str</b>'</em> can hold. </p>
-<p>For non-dynamic s_strings it returns the same value as function '<b>s_strmaxlen</b>'. For dynamic s_strings it indicates how much storage space is currently allocated to it.</p>
+<p>Returns the number of characters that are currently allocated to s_string <em class="arg">'<b>str</b>'</em>. </p>
+<p>For non-dynamic s_strings it is fixed and returns the same value as function '<b><a class="el" href="#a06d297c36acdf977ff4c3ed13de05fef" title="Returns the maximum number of characters that the s_string &#39;str&#39; can hold.">s_strmaxlen</a></b>'. For dynamic s_strings it can grow as needed.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">str</td><td>Pointer to the s_string.</td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section return"><dt>Returns</dt><dd>The maximum length of s_string <em class="arg">'<b>str</b>'</em>. </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>The number of characters that can be fitted in the currently allocated space for s_string <em class="arg">'<b>str</b>'</em>. </dd></dl>
 
 </div>
 </div>
@@ -4489,7 +4490,7 @@ Here is the caller graph for this function:</div>
   </table>
   </dd>
 </dl>
-<dl class="section return"><dt>Returns</dt><dd>A pointer to a new, dynamically allocated s_string object that contains a copy of the characters from the s_string <em class="arg">'<b>src</b>'</em>. The new object must be freed with 'free' when not in use anymore. If <em class="arg">'<b>src</b>'</em> is NULL or it is empty or <em class="arg">'<b>start</b>'</em> is beyond <em class="arg">'<b>src</b>'</em> length or some error occurs, <em class="arg">'<b>s_strdup</b>'</em> will return NULL. </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>A pointer to a new, dynamically allocated s_string object that contains a copy of the characters from the s_string <em class="arg">'<b>src</b>'</em>. The new object must be freed with 'free' when not in use anymore. If <em class="arg">'<b>src</b>'</em> is NULL or it is empty or <em class="arg">'<b>start</b>'</em> is beyond <em class="arg">'<b>src</b>'</em> length or some error occurs, <em class="arg">'<b><a class="el" href="#a7e82ab5cbac84c9fd972078118b9bcee" title="Creates in the heap a dynamically allocated copy of the portion of s_string &#39;src&#39; starting at index &#39;...">s_strdup</a></b>'</em> will return NULL. </dd></dl>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -4521,7 +4522,7 @@ Here is the call graph for this function:</div>
   </table>
   </dd>
 </dl>
-<dl class="section return"><dt>Returns</dt><dd>A pointer to a new, dynamically allocated s_string object that contains a copy of the characters from the C-string <em class="arg">'<b>str</b>'</em>. The new object must be freed with 'free' when not in use anymore. If <em class="arg">'<b>str</b>'</em> is NULL or it is empty or some error occurs, <em class="arg">'<b>s_strdup_c</b>'</em> will return NULL. </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>A pointer to a new, dynamically allocated s_string object that contains a copy of the characters from the C-string <em class="arg">'<b>str</b>'</em>. The new object must be freed with 'free' when not in use anymore. If <em class="arg">'<b>str</b>'</em> is NULL or it is empty or some error occurs, <em class="arg">'<b><a class="el" href="#a5bb55002065915d8587e451ec8a702a8" title="Creates in the heap a dynamically allocated copy of the C-string &#39;str&#39;.">s_strdup_c</a></b>'</em> will return NULL. </dd></dl>
 
 </div>
 </div>
@@ -5012,7 +5013,7 @@ Here is the caller graph for this function:</div>
   </table>
   </dd>
 </dl>
-<dl class="section return"><dt>Returns</dt><dd>A pointer to a new, dynamically allocated s_string object that contains a copy of the characters from the s_string <em class="arg">'<b>str</b>'</em>. The new object must be freed with 'free' when not in use anymore. If <em class="arg">'<b>str</b>'</em> is NULL or it is empty or <em class="arg">'<b>start</b>'</em> is beyond <em class="arg">'<b>str</b>'</em> length or <em class="arg">'<b>len</b>'</em> is zero, or some error occurs, <em class="arg">'<b>s_strldup</b>'</em> will return NULL. </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>A pointer to a new, dynamically allocated s_string object that contains a copy of the characters from the s_string <em class="arg">'<b>str</b>'</em>. The new object must be freed with 'free' when not in use anymore. If <em class="arg">'<b>str</b>'</em> is NULL or it is empty or <em class="arg">'<b>start</b>'</em> is beyond <em class="arg">'<b>str</b>'</em> length or <em class="arg">'<b>len</b>'</em> is zero, or some error occurs, <em class="arg">'<b><a class="el" href="#a9fd8947a4e6924dce6f904c143ffdefb" title="Creates in the heap a dynamically allocated s_string object capable of holding at most the lesser of ...">s_strldup</a></b>'</em> will return NULL. </dd></dl>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -5049,7 +5050,7 @@ Here is the call graph for this function:</div>
   </table>
   </dd>
 </dl>
-<dl class="section return"><dt>Returns</dt><dd>A pointer to a new, dynamically allocated s_string object that contains a copy of the characters from the C-string <em class="arg">'<b>str</b>'</em>. The new object must be freed with 'free' when not in use anymore. If <em class="arg">'<b>str</b>'</em> is NULL or it is empty or <em class="arg">'<b>len</b>'</em> is zero or some error occurs, <em class="arg">'<b>s_strldup_c</b>'</em> will return NULL. </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>A pointer to a new, dynamically allocated s_string object that contains a copy of the characters from the C-string <em class="arg">'<b>str</b>'</em>. The new object must be freed with 'free' when not in use anymore. If <em class="arg">'<b>str</b>'</em> is NULL or it is empty or <em class="arg">'<b>len</b>'</em> is zero or some error occurs, <em class="arg">'<b><a class="el" href="#a4156133e9f6cc670d311176bdce8c004" title="Creates in the heap a dynamically allocated s_string object capable of holding at most the lesser of ...">s_strldup_c</a></b>'</em> will return NULL. </dd></dl>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
@@ -5139,7 +5140,7 @@ Here is the caller graph for this function:</div>
   </table>
   </dd>
 </dl>
-<dl class="section return"><dt>Returns</dt><dd>A status value that must be passed to function <em class="arg">'<b>s_strunlock</em> </b>' when unlocking the s_string. Its value is negative if an error occured, zero if the s_string is not thread-safe and does not require/support locking, one if the s_string was locked successfully or two if the s_string was already locked by the same thread. </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>A status value that must be passed to function <em class="arg">'<b><a class="el" href="#a822bbacc9a141602e79fabfa7752a914" title="Unlocks a thread-safe s_string that is locked by a previous call to function &#39;s_strlock&#39;.">s_strunlock</a></b>'</em> when unlocking the s_string. Its value is negative if an error occured, zero if the s_string is not thread-safe and does not require/support locking, one if the s_string was locked successfully or two if the s_string was already locked by the same thread. </dd></dl>
 
 </div>
 </div>
@@ -5172,7 +5173,7 @@ Here is the caller graph for this function:</div>
   </table>
   </dd>
 </dl>
-<dl class="section return"><dt>Returns</dt><dd>A status value that must be passed to function <em class="arg">'<b>s_strunlock2</em> </b>' when unlocking the s_strings. Its value is negative if an error occured, zero if the s_string is not thread-safe and does not require/support locking, one if the s_string was locked successfully or two if the s_string was already locked by the same thread. </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>A status value that must be passed to function <em class="arg">'<b><a class="el" href="#aaae20afdb3339b456185142d9f53f09a" title="Unlocks two thread-safe s_strings that are locked by a previous call to function &#39;s_strlock2&#39;.">s_strunlock2</a></b>'</em> when unlocking the s_strings. Its value is negative if an error occured, zero if the s_string is not thread-safe and does not require/support locking, one if the s_string was locked successfully or two if the s_string was already locked by the same thread. </dd></dl>
 
 </div>
 </div>
@@ -5268,14 +5269,14 @@ Here is the caller graph for this function:</div>
 </div><div class="memdoc">
 
 <p>Returns the maximum number of characters that the s_string <em class="arg">'<b>str</b>'</em> can hold. </p>
-<p>For non-dynamic s_strings it returns the same value as function '<b>s_stralloclen</b>'. For dynamic s_strings it does not indicate how much storage space is currently allocated, but how large it can grow if necessary.</p>
+<p>For non-dynamic s_strings it returns the same value as function '<b><a class="el" href="#a9cccbb621bd570d04e6bcf43f7cb1811" title="Returns the number of characters that are currently allocated to s_string &#39;str&#39;.">s_stralloclen</a></b>'. For dynamic s_strings it indicates how large it can grow if necessary and is 4294967295 characters on 64-bit systems, 2147483647 characters on 32-bit systems and 32767 characters on 16-bit systems</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">str</td><td>Pointer to the s_string.</td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section return"><dt>Returns</dt><dd>The maximum length of s_string <em class="arg">'<b>str</b>'</em>. </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>The maximum length s_string <em class="arg">'<b>str</b>'</em> can hold. </dd></dl>
 
 </div>
 </div>
@@ -5510,7 +5511,7 @@ s_strncat_c
   </table>
   </dd>
 </dl>
-<dl class="section return"><dt>Returns</dt><dd>A pointer to a new, dynamically allocated s_string object that contains a copy of the characters from the s_string <em class="arg">'<b>str</b>'</em>. The new object must be freed with 'free' when not in use anymore. If <em class="arg">'<b>str</b>'</em> is NULL or it is empty and <em class="arg">'<b>len</b>'</em> is zero or <em class="arg">'<b>start</b>'</em> is beyond <em class="arg">'<b>str</b>'</em> length or <em class="arg">'<b>len</b>'</em> is zero, or some error occurs, <em class="arg">'<b>s_strndup</b>'</em> will return NULL. </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>A pointer to a new, dynamically allocated s_string object that contains a copy of the characters from the s_string <em class="arg">'<b>str</b>'</em>. The new object must be freed with 'free' when not in use anymore. If <em class="arg">'<b>str</b>'</em> is NULL or it is empty and <em class="arg">'<b>len</b>'</em> is zero or <em class="arg">'<b>start</b>'</em> is beyond <em class="arg">'<b>str</b>'</em> length or <em class="arg">'<b>len</b>'</em> is zero, or some error occurs, <em class="arg">'<b><a class="el" href="#a3b1a70dacf541f37f0c8d45d4ac8ff01" title="Creates in the heap a dynamically allocated s_string object capable of holding at most the greater be...">s_strndup</a></b>'</em> will return NULL. </dd></dl>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -5547,7 +5548,7 @@ Here is the call graph for this function:</div>
   </table>
   </dd>
 </dl>
-<dl class="section return"><dt>Returns</dt><dd>A pointer to a new, dynamically allocated s_string object that contains a copy of the characters from the C-string <em class="arg">'<b>str</b>'</em>. The new object must be freed with 'free' when not in use anymore. If <em class="arg">'<b>str</b>'</em> is NULL or it is empty and <em class="arg">'<b>len</b>'</em> is zero or some error occurs, <em class="arg">'<b>s_strndup_c</b>'</em> will return NULL. </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>A pointer to a new, dynamically allocated s_string object that contains a copy of the characters from the C-string <em class="arg">'<b>str</b>'</em>. The new object must be freed with 'free' when not in use anymore. If <em class="arg">'<b>str</b>'</em> is NULL or it is empty and <em class="arg">'<b>len</b>'</em> is zero or some error occurs, <em class="arg">'<b><a class="el" href="#a5026f407ebbe279d202bc3dba2c090f6" title="Creates in the heap a dynamically allocated s_string object capable of holding at most the greater be...">s_strndup_c</a></b>'</em> will return NULL. </dd></dl>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
@@ -6304,12 +6305,12 @@ Here is the call graph for this function:</div>
       </table>
 </div><div class="memdoc">
 
-<p>Unlocks a thread-safe s_string that is locked by a previous call to function '<b>s_strlock</b>'. </p>
+<p>Unlocks a thread-safe s_string that is locked by a previous call to function '<b><a class="el" href="#aae305eaedd992570b8e753f7fb379024" title="Locks a thread-safe s_string so it can be manipulated safely by the calling thread.">s_strlock</a></b>'. </p>
 <p>If a thread wants to perform a series of operations on a thread- safe s_string and there is the risk of another thread operating on the same s_string at the same time, the s_string must be locked prior to the first operation and unlocked when the sequence is finished.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">str</td><td>Pointer to the s_string to be unlocked.</td></tr>
-    <tr><td class="paramname">status</td><td>The return value of the function '<b>s_strlock</b>' that caused the s_string to be locked.</td></tr>
+    <tr><td class="paramname">status</td><td>The return value of the function '<b><a class="el" href="#aae305eaedd992570b8e753f7fb379024" title="Locks a thread-safe s_string so it can be manipulated safely by the calling thread.">s_strlock</a></b>' that caused the s_string to be locked.</td></tr>
   </table>
   </dd>
 </dl>
@@ -6341,13 +6342,13 @@ Here is the call graph for this function:</div>
       </table>
 </div><div class="memdoc">
 
-<p>Unlocks two thread-safe s_strings that are locked by a previous call to function '<b>s_strlock2</b>'. </p>
+<p>Unlocks two thread-safe s_strings that are locked by a previous call to function '<b><a class="el" href="#a96448bd5235c36baef33a071bab6092d" title="Locks simultaneously two thread-safe s_strings so they can be manipulated safely by the calling threa...">s_strlock2</a></b>'. </p>
 <p>If a thread wants to perform a series of operations on a thread- safe s_string and there is the risk of another thread operating on the same s_string at the same time, the s_string must be locked prior to the first operation and unlocked when the sequence is finished.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">str1</td><td>Pointer to one of to the s_strings to be unlocked.</td></tr>
     <tr><td class="paramname">str2</td><td>Pointer the other s_string to be unlocked.</td></tr>
-    <tr><td class="paramname">status</td><td>The return value of the function '<b>s_strlock</b>' that caused the s_string to be locked.</td></tr>
+    <tr><td class="paramname">status</td><td>The return value of the function '<b><a class="el" href="#a96448bd5235c36baef33a071bab6092d" title="Locks simultaneously two thread-safe s_strings so they can be manipulated safely by the calling threa...">s_strlock2</a></b>' that caused the s_string to be locked.</td></tr>
   </table>
   </dd>
 </dl>
