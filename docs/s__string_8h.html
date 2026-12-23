@@ -139,14 +139,15 @@ This graph shows which files directly or indirectly include this file:</div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-define-members" class="groupheader"><a id="define-members" name="define-members"></a>
 Macros</h2></td></tr>
+<tr class="memitem:ab3bd7fef0819ea39c7790dfb5e23530e" id="r_ab3bd7fef0819ea39c7790dfb5e23530e"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#ab3bd7fef0819ea39c7790dfb5e23530e">SSIZE_T_MIN</a>&#160;&#160;&#160;( (ssize_t)1 &lt;&lt; ( 8 * __SIZEOF_SIZE_T__ - 1 ))</td></tr>
 <tr class="memitem:ac3848afcf28c7adf2163740750594f68" id="r_ac3848afcf28c7adf2163740750594f68"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#ac3848afcf28c7adf2163740750594f68">S_STATUS_INVALID_S_STRING</a>&#160;&#160;&#160;-1</td></tr>
 <tr class="memitem:aa3e837ed55ff788efa6b6df83761e399" id="r_aa3e837ed55ff788efa6b6df83761e399"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#aa3e837ed55ff788efa6b6df83761e399">S_STATUS_INVALID_PARAMETER</a>&#160;&#160;&#160;-2</td></tr>
 <tr class="memitem:ae2a7f7a8c7f272fdaea9843ead6619e8" id="r_ae2a7f7a8c7f272fdaea9843ead6619e8"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#ae2a7f7a8c7f272fdaea9843ead6619e8">S_STATUS_S_STRING_LOCKED</a>&#160;&#160;&#160;-3</td></tr>
 <tr class="memitem:afa242b6d4a89105c6d9749c474cb26cc" id="r_afa242b6d4a89105c6d9749c474cb26cc"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#afa242b6d4a89105c6d9749c474cb26cc">TINY_LIMIT</a>&#160;&#160;&#160;((1u&lt;&lt;8)-1)</td></tr>
 <tr class="memdesc:afa242b6d4a89105c6d9749c474cb26cc"><td class="mdescLeft">&#160;</td><td class="mdescRight">The maximum length a tiny s_string can have.  <br /></td></tr>
-<tr class="memitem:a606dce1b1d94811cd2c7cf8d0a0106ba" id="r_a606dce1b1d94811cd2c7cf8d0a0106ba"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#a606dce1b1d94811cd2c7cf8d0a0106ba">SMALL_LIMIT</a>&#160;&#160;&#160;((1u&lt;&lt;15)-1)</td></tr>
+<tr class="memitem:a606dce1b1d94811cd2c7cf8d0a0106ba" id="r_a606dce1b1d94811cd2c7cf8d0a0106ba"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#a606dce1b1d94811cd2c7cf8d0a0106ba">SMALL_LIMIT</a>&#160;&#160;&#160;((1u&lt;&lt;15)-2)</td></tr>
 <tr class="memdesc:a606dce1b1d94811cd2c7cf8d0a0106ba"><td class="mdescLeft">&#160;</td><td class="mdescRight">The maximum length a small s_string can have.  <br /></td></tr>
-<tr class="memitem:a8c19d83cc6adddbf49cab1e8d6da45d9" id="r_a8c19d83cc6adddbf49cab1e8d6da45d9"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#a8c19d83cc6adddbf49cab1e8d6da45d9">LARGE_LIMIT</a>&#160;&#160;&#160;((1u&lt;&lt;15)-1)</td></tr>
+<tr class="memitem:a8c19d83cc6adddbf49cab1e8d6da45d9" id="r_a8c19d83cc6adddbf49cab1e8d6da45d9"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#a8c19d83cc6adddbf49cab1e8d6da45d9">LARGE_LIMIT</a>&#160;&#160;&#160;((1u&lt;&lt;15)-2)</td></tr>
 <tr class="memdesc:a8c19d83cc6adddbf49cab1e8d6da45d9"><td class="mdescLeft">&#160;</td><td class="mdescRight">The maximum length a large s_string can have.  <br /></td></tr>
 <tr class="memitem:a6fa7dd531345af09571a1906c589d1ac" id="r_a6fa7dd531345af09571a1906c589d1ac"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#a6fa7dd531345af09571a1906c589d1ac">auto_s_string</a>(name,  maxsize)</td></tr>
 <tr class="memdesc:a6fa7dd531345af09571a1906c589d1ac"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates on the stack an automatic local variable of type s_string capable of holding up to <em class="arg">'<b>maxsize</b>'</em> characters. Can only be used inside a function. The resulting s_string starts empty.  <br /></td></tr>
@@ -159,35 +160,37 @@ Macros</h2></td></tr>
 <tr class="memitem:a8a536b11770ea94653030a2a9645926c" id="r_a8a536b11770ea94653030a2a9645926c"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#a8a536b11770ea94653030a2a9645926c">static_const_s_string_c</a>(name,  val)</td></tr>
 <tr class="memdesc:a8a536b11770ea94653030a2a9645926c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates a constant static local or file scope variable of type s_string with value '<b>val</b>'.  <br /></td></tr>
 <tr class="memitem:a8ea8186ec3acde62acb208e02f825c39" id="r_a8ea8186ec3acde62acb208e02f825c39"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#a8ea8186ec3acde62acb208e02f825c39">static_s_string</a>(name,  maxsize)</td></tr>
-<tr class="memdesc:a8ea8186ec3acde62acb208e02f825c39"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates a static local or file scope variable of type s_string capable of holding up to <em class="arg">'<b>maxsize</b>'</em> characters. <em class="arg">'<b>maxsize</b>'</em> can be at most 4294967295 characters on 64-bit systems, 2147483647 characters on 32-bit systems and 32767 characters on 16-bit systems. The resulting string starts empty.  <br /></td></tr>
+<tr class="memdesc:a8ea8186ec3acde62acb208e02f825c39"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates a static local or file scope variable of type s_string capable of holding up to <em class="arg">'<b>maxsize</b>'</em> characters. <em class="arg">'<b>maxsize</b>'</em> can be at most 4294967295 characters on 64-bit systems, 2147483646 characters on 32-bit systems and 32766 characters on 16-bit systems. The resulting string starts empty.  <br /></td></tr>
 <tr class="memitem:a78104074b15c54467270a3fc433d45f6" id="r_a78104074b15c54467270a3fc433d45f6"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#a78104074b15c54467270a3fc433d45f6">static_s_string_c</a>(name,  maxsize,  val)</td></tr>
-<tr class="memdesc:a78104074b15c54467270a3fc433d45f6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates a static local or file scope variable of type s_string capable of holding up to <em class="arg">'<b>maxsize</b>'</em> characters. <em class="arg">'<b>maxsize</b>'</em> can be at most 4294967295 characters on 64-bit systems, 2147483647 characters on 32-bit systems and 32767 characters on 16-bit systems. The resulting string is initialized with constant <em class="arg">'<b>val</b>'</em>.  <br /></td></tr>
+<tr class="memdesc:a78104074b15c54467270a3fc433d45f6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates a static local or file scope variable of type s_string capable of holding up to <em class="arg">'<b>maxsize</b>'</em> characters. <em class="arg">'<b>maxsize</b>'</em> can be at most 4294967295 characters on 64-bit systems, 2147483646 characters on 32-bit systems and 32766 characters on 16-bit systems. The resulting string is initialized with constant <em class="arg">'<b>val</b>'</em>.  <br /></td></tr>
 <tr class="memitem:af6310be246029360655615b77dd4e8eb" id="r_af6310be246029360655615b77dd4e8eb"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#af6310be246029360655615b77dd4e8eb">static_s_string_array</a>(name,  count,  maxsize)</td></tr>
-<tr class="memdesc:af6310be246029360655615b77dd4e8eb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates a static local or file scope array of s_string objects with <em class="arg">'<b>count</b>'</em> elements of up to <em class="arg">'<b>maxsize</b>'</em> characters each. <em class="arg">'<b>maxsize</b>'</em> can be at most 4294967295 characters on 64-bit systems, 2147483647 characters on 32-bit systems and 32767 characters on 16-bit systems. The resulting strings start empty.  <br /></td></tr>
+<tr class="memdesc:af6310be246029360655615b77dd4e8eb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates a static local or file scope array of s_string objects with <em class="arg">'<b>count</b>'</em> elements of up to <em class="arg">'<b>maxsize</b>'</em> characters each. <em class="arg">'<b>maxsize</b>'</em> can be at most 4294967295 characters on 64-bit systems, 2147483646 characters on 32-bit systems and 32766 characters on 16-bit systems. The resulting strings start empty.  <br /></td></tr>
 <tr class="memitem:ab9bff00df654bd6a95256e98ca47a036" id="r_ab9bff00df654bd6a95256e98ca47a036"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#ab9bff00df654bd6a95256e98ca47a036">static_dynamic_s_string</a>(name,  initialsize)</td></tr>
-<tr class="memdesc:ab9bff00df654bd6a95256e98ca47a036"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates a static local or file scope variable of type dynamic s_string capable of holding up to <em class="arg">'<b>initialsize</b>'</em> characters at first. <em class="arg">'<b>initialsize</b>'</em> can be at most 4294967295 characters on 64-bit systems, 2147483647 characters on 32-bit systems and 32767 characters on 16-bit systems. The resulting string starts empty.  <br /></td></tr>
+<tr class="memdesc:ab9bff00df654bd6a95256e98ca47a036"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates a static local or file scope variable of type dynamic s_string capable of holding up to <em class="arg">'<b>initialsize</b>'</em> characters at first. <em class="arg">'<b>initialsize</b>'</em> can be at most 4294967295 characters on 64-bit systems, 2147483646 characters on 32-bit systems and 32766 characters on 16-bit systems. The resulting string starts empty.  <br /></td></tr>
 <tr class="memitem:aa89350ff912a6c1d9a4316140511f565" id="r_aa89350ff912a6c1d9a4316140511f565"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#aa89350ff912a6c1d9a4316140511f565">global_dynamic_s_string</a>(name,  initialsize)</td></tr>
-<tr class="memdesc:aa89350ff912a6c1d9a4316140511f565"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates a global variable of type dynamic s_string capable of holding up to <em class="arg">'<b>initialsize</b>'</em> characters at first. <em class="arg">'<b>initialsize</b>'</em> can be at most 4294967295 characters on 64-bit systems, 2147483647 characters on 32-bit systems and 32767 characters on 16-bit systems. The resulting string starts empty. Cannot be used inside a function.  <br /></td></tr>
+<tr class="memdesc:aa89350ff912a6c1d9a4316140511f565"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates a global variable of type dynamic s_string capable of holding up to <em class="arg">'<b>initialsize</b>'</em> characters at first. <em class="arg">'<b>initialsize</b>'</em> can be at most 4294967295 characters on 64-bit systems, 2147483646 characters on 32-bit systems and 32766 characters on 16-bit systems. The resulting string starts empty. Cannot be used inside a function.  <br /></td></tr>
 <tr class="memitem:af835617bcb1754d59a85310365471375" id="r_af835617bcb1754d59a85310365471375"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#af835617bcb1754d59a85310365471375">static_threadsafe_s_string</a>(name,  maxsize)</td></tr>
-<tr class="memdesc:af835617bcb1754d59a85310365471375"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates a thread-safe static local or file scope variable of type s_string capable of holding up to <em class="arg">'<b>maxsize</b>'</em> characters. <em class="arg">'<b>maxsize</b>'</em> can be at most 4294967295 characters on 64-bit systems, 2147483647 characters on 32-bit systems and 32767 characters on 16-bit systems. The resulting string starts empty.  <br /></td></tr>
+<tr class="memdesc:af835617bcb1754d59a85310365471375"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates a thread-safe static local or file scope variable of type s_string capable of holding up to <em class="arg">'<b>maxsize</b>'</em> characters. <em class="arg">'<b>maxsize</b>'</em> can be at most 4294967295 characters on 64-bit systems, 2147483646 characters on 32-bit systems and 32766 characters on 16-bit systems. The resulting string starts empty.  <br /></td></tr>
 <tr class="memitem:a9e79593ce63ae76921fa638cd50dfbe0" id="r_a9e79593ce63ae76921fa638cd50dfbe0"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#a9e79593ce63ae76921fa638cd50dfbe0">static_threadsafe_s_string_c</a>(name,  maxsize,  val)</td></tr>
-<tr class="memdesc:a9e79593ce63ae76921fa638cd50dfbe0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates a thread-safe static local or file scope variable of type s_string capable of holding up to <em class="arg">'<b>maxsize</b>'</em> characters at first. <em class="arg">'<b>maxsize</b>'</em> can be at most 4294967295 characters on 64-bit systems, 2147483647 characters on 32-bit systems and 32767 characters on 16-bit systems. The resulting string starts with initial value <em class="arg">'<b>val</b>'</em>.  <br /></td></tr>
+<tr class="memdesc:a9e79593ce63ae76921fa638cd50dfbe0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates a thread-safe static local or file scope variable of type s_string capable of holding up to <em class="arg">'<b>maxsize</b>'</em> characters at first. <em class="arg">'<b>maxsize</b>'</em> can be at most 4294967295 characters on 64-bit systems, 2147483646 characters on 32-bit systems and 32766 characters on 16-bit systems. The resulting string starts with initial value <em class="arg">'<b>val</b>'</em>.  <br /></td></tr>
 <tr class="memitem:a8d4b91a632ba6c33fe3729e10b899f97" id="r_a8d4b91a632ba6c33fe3729e10b899f97"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#a8d4b91a632ba6c33fe3729e10b899f97">global_threadsafe_s_string</a>(name,  maxsize)</td></tr>
-<tr class="memdesc:a8d4b91a632ba6c33fe3729e10b899f97"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates a thread-safe static local or file scope variable of type s_string capable of holding up to <em class="arg">'<b>maxsize</b>'</em> characters at first. <em class="arg">'<b>maxsize</b>'</em> can be at most 4294967295 characters on 64-bit systems, 2147483647 characters on 32-bit systems and 32767 characters on 16-bit systems. The resulting string starts empty.  <br /></td></tr>
+<tr class="memdesc:a8d4b91a632ba6c33fe3729e10b899f97"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates a thread-safe static local or file scope variable of type s_string capable of holding up to <em class="arg">'<b>maxsize</b>'</em> characters at first. <em class="arg">'<b>maxsize</b>'</em> can be at most 4294967295 characters on 64-bit systems, 2147483646 characters on 32-bit systems and 32766 characters on 16-bit systems. The resulting string starts empty.  <br /></td></tr>
 <tr class="memitem:a181119e467614a18f80c1e37801fcadb" id="r_a181119e467614a18f80c1e37801fcadb"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#a181119e467614a18f80c1e37801fcadb">global_threadsafe_s_string_c</a>(name,  maxsize,  val)</td></tr>
-<tr class="memdesc:a181119e467614a18f80c1e37801fcadb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates a thread-safe static local or file scope variable of type s_string capable of holding up to <em class="arg">'<b>maxsize</b>'</em> characters at first. <em class="arg">'<b>maxsize</b>'</em> can be at most 4294967295 characters on 64-bit systems, 2147483647 characters on 32-bit systems and 32767 characters on 16-bit systems. The resulting string starts with initial value <em class="arg">'<b>val</b>'</em>.  <br /></td></tr>
+<tr class="memdesc:a181119e467614a18f80c1e37801fcadb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates a thread-safe static local or file scope variable of type s_string capable of holding up to <em class="arg">'<b>maxsize</b>'</em> characters at first. <em class="arg">'<b>maxsize</b>'</em> can be at most 4294967295 characters on 64-bit systems, 2147483646 characters on 32-bit systems and 32766 characters on 16-bit systems. The resulting string starts with initial value <em class="arg">'<b>val</b>'</em>.  <br /></td></tr>
 <tr class="memitem:a73f5d54b53f89136bcd5cd7b1ba5a163" id="r_a73f5d54b53f89136bcd5cd7b1ba5a163"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#a73f5d54b53f89136bcd5cd7b1ba5a163">global_s_string</a>(name,  maxsize)</td></tr>
-<tr class="memdesc:a73f5d54b53f89136bcd5cd7b1ba5a163"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates a global s_string variable capable of holding up to <em class="arg">'<b>maxsize</b>'</em> characters. <em class="arg">'<b>maxsize</b>'</em> can be at most 4294967295 characters on 64-bit systems, 2147483647 characters on 32-bit systems and 32767 characters on 16-bit systems. The resulting string starts empty. Cannot be used inside a function.  <br /></td></tr>
+<tr class="memdesc:a73f5d54b53f89136bcd5cd7b1ba5a163"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates a global s_string variable capable of holding up to <em class="arg">'<b>maxsize</b>'</em> characters. <em class="arg">'<b>maxsize</b>'</em> can be at most 4294967295 characters on 64-bit systems, 2147483646 characters on 32-bit systems and 32766 characters on 16-bit systems. The resulting string starts empty. Cannot be used inside a function.  <br /></td></tr>
 <tr class="memitem:a99f1e514208c10f3fd68fc70db38edd8" id="r_a99f1e514208c10f3fd68fc70db38edd8"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#a99f1e514208c10f3fd68fc70db38edd8">global_s_string_c</a>(name,  maxsize,  val)</td></tr>
-<tr class="memdesc:a99f1e514208c10f3fd68fc70db38edd8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates a global s_string variable capable of holding up to <em class="arg">'<b>maxsize</b>'</em> characters. <em class="arg">'<b>maxsize</b>'</em> can be at most 4294967295 characters on 64-bit systems, 2147483647 characters on 32-bit systems and 32767 characters on 16-bit systems. The resulting string is initialized with constant <em class="arg">'<b>val</b>'</em>.  <br /></td></tr>
+<tr class="memdesc:a99f1e514208c10f3fd68fc70db38edd8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates a global s_string variable capable of holding up to <em class="arg">'<b>maxsize</b>'</em> characters. <em class="arg">'<b>maxsize</b>'</em> can be at most 4294967295 characters on 64-bit systems, 2147483646 characters on 32-bit systems and 32766 characters on 16-bit systems. The resulting string is initialized with constant <em class="arg">'<b>val</b>'</em>.  <br /></td></tr>
 <tr class="memitem:ade5d0b08a1dd8f43e2cd4c4c36661581" id="r_ade5d0b08a1dd8f43e2cd4c4c36661581"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#ade5d0b08a1dd8f43e2cd4c4c36661581">global_s_string_array</a>(name,  count,  maxsize)</td></tr>
-<tr class="memdesc:ade5d0b08a1dd8f43e2cd4c4c36661581"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates a global array of s_string objects with <em class="arg">'<b>count</b>'</em> elements of up to <em class="arg">'<b>maxsize</b>'</em> characters. <em class="arg">'<b>maxsize</b>'</em> can be at most 4294967295 characters on 64-bit systems, 2147483647 characters on 32-bit systems and 32767 characters on 16-bit systems. The resulting strings starts empty. Cannot be used inside a function.  <br /></td></tr>
-<tr class="memitem:a3465775892e68863260ac627c67a9009" id="r_a3465775892e68863260ac627c67a9009"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#a3465775892e68863260ac627c67a9009">field_s_string</a>(name,  maxsize)</td></tr>
-<tr class="memdesc:a3465775892e68863260ac627c67a9009"><td class="mdescLeft">&#160;</td><td class="mdescRight">Declares a structure field of type s_string capable of holding up to <em class="arg">'<b>maxsize</b>'</em> characters. <em class="arg">'<b>maxsize</b>'</em> can be at most 4294967295 characters on 64-bit systems, 2147483647 characters on 32-bit systems and 32767 characters on 16-bit systems.  <br /></td></tr>
-<tr class="memitem:a72e25b2653711b68c9130aeea19f5adb" id="r_a72e25b2653711b68c9130aeea19f5adb"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#a72e25b2653711b68c9130aeea19f5adb">field_s_string_init</a>(var,  field)</td></tr>
-<tr class="memdesc:a72e25b2653711b68c9130aeea19f5adb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Initialize an s_string field in a structure-type variable.  <br /></td></tr>
-<tr class="memitem:a4c9a30dafcbbc1c379f87142255dcd6b" id="r_a4c9a30dafcbbc1c379f87142255dcd6b"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#a4c9a30dafcbbc1c379f87142255dcd6b">field_s_string_init_c</a>(var,  field,  val)</td></tr>
-<tr class="memdesc:a4c9a30dafcbbc1c379f87142255dcd6b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Initialize an s_string field in a structure-type variable with an initial value.  <br /></td></tr>
+<tr class="memdesc:ade5d0b08a1dd8f43e2cd4c4c36661581"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates a global array of s_string objects with <em class="arg">'<b>count</b>'</em> elements of up to <em class="arg">'<b>maxsize</b>'</em> characters. <em class="arg">'<b>maxsize</b>'</em> can be at most 4294967295 characters on 64-bit systems, 2147483646 characters on 32-bit systems and 32766 characters on 16-bit systems. The resulting strings starts empty. Cannot be used inside a function.  <br /></td></tr>
+<tr class="memitem:a5ea099e3b31a6a5a2309e66ef11aca98" id="r_a5ea099e3b31a6a5a2309e66ef11aca98"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#a5ea099e3b31a6a5a2309e66ef11aca98">s_string_field</a>(name,  maxsize)</td></tr>
+<tr class="memdesc:a5ea099e3b31a6a5a2309e66ef11aca98"><td class="mdescLeft">&#160;</td><td class="mdescRight">Declares a structure field of type s_string capable of holding up to <em class="arg">'<b>maxsize</b>'</em> characters. <em class="arg">'<b>maxsize</b>'</em> can be at most 4294967295 characters on 64-bit systems, 2147483646 characters on 32-bit systems and 32766 characters on 16-bit systems.  <br /></td></tr>
+<tr class="memitem:a0ef2d33750a100582c85f64b7c57c39d" id="r_a0ef2d33750a100582c85f64b7c57c39d"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#a0ef2d33750a100582c85f64b7c57c39d">s_string_field_init</a>(var,  field)</td></tr>
+<tr class="memdesc:a0ef2d33750a100582c85f64b7c57c39d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Initialize an s_string field in a structure-type variable.  <br /></td></tr>
+<tr class="memitem:ab121ebb5531eeb8bea961145f9a82d31" id="r_ab121ebb5531eeb8bea961145f9a82d31"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#ab121ebb5531eeb8bea961145f9a82d31">s_string_field_init_c</a>(var,  field,  val)</td></tr>
+<tr class="memdesc:ab121ebb5531eeb8bea961145f9a82d31"><td class="mdescLeft">&#160;</td><td class="mdescRight">Initialize an s_string field in a structure-type variable with an initial value.  <br /></td></tr>
+<tr class="memitem:ab123a519aced1b98b00df91cb5af0559" id="r_ab123a519aced1b98b00df91cb5af0559"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#ab123a519aced1b98b00df91cb5af0559">s_string_field_reinit</a>(var,  field)</td></tr>
+<tr class="memdesc:ab123a519aced1b98b00df91cb5af0559"><td class="mdescLeft">&#160;</td><td class="mdescRight">Re-initialize an s_string field of a structure-type variable that was copied from another variable using functions like memcpy or similar.  <br /></td></tr>
 <tr class="memitem:a56a6bbd2ae05ee9430fa7e7211ef6000" id="r_a56a6bbd2ae05ee9430fa7e7211ef6000"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#a56a6bbd2ae05ee9430fa7e7211ef6000">s_strlwr</a>(s)</td></tr>
 <tr class="memdesc:a56a6bbd2ae05ee9430fa7e7211ef6000"><td class="mdescLeft">&#160;</td><td class="mdescRight">Converts all uppercase letters from an s_string to lowercase.  <br /></td></tr>
 <tr class="memitem:a0126745a58d6946fa2645e9df3c3bdf3" id="r_a0126745a58d6946fa2645e9df3c3bdf3"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#a0126745a58d6946fa2645e9df3c3bdf3">s_strupr</a>(str)</td></tr>
@@ -535,102 +538,6 @@ Variables</h2></td></tr>
 
 </div>
 </div>
-<a id="a3465775892e68863260ac627c67a9009" name="a3465775892e68863260ac627c67a9009"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a3465775892e68863260ac627c67a9009">&#9670;&#160;</a></span>field_s_string</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">#define field_s_string</td>
-          <td>(</td>
-          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>name</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>maxsize</em></span>&#160;)</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p>Declares a structure field of type s_string capable of holding up to <em class="arg">'<b>maxsize</b>'</em> characters. <em class="arg">'<b>maxsize</b>'</em> can be at most 4294967295 characters on 64-bit systems, 2147483647 characters on 32-bit systems and 32767 characters on 16-bit systems. </p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">name</td><td>Name of the field.</td></tr>
-    <tr><td class="paramname">maxsize</td><td>The maximum number of characters that the field will be able to store. </td></tr>
-  </table>
-  </dd>
-</dl>
-
-</div>
-</div>
-<a id="a72e25b2653711b68c9130aeea19f5adb" name="a72e25b2653711b68c9130aeea19f5adb"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a72e25b2653711b68c9130aeea19f5adb">&#9670;&#160;</a></span>field_s_string_init</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">#define field_s_string_init</td>
-          <td>(</td>
-          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>var</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>field</em></span>&#160;)</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p>Initialize an s_string field in a structure-type variable. </p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">var</td><td>Name of the structure variable. If it is a pointer it must be dereferenced.</td></tr>
-    <tr><td class="paramname">field</td><td>Name of the s_string field to be initialized. </td></tr>
-  </table>
-  </dd>
-</dl>
-
-</div>
-</div>
-<a id="a4c9a30dafcbbc1c379f87142255dcd6b" name="a4c9a30dafcbbc1c379f87142255dcd6b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a4c9a30dafcbbc1c379f87142255dcd6b">&#9670;&#160;</a></span>field_s_string_init_c</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">#define field_s_string_init_c</td>
-          <td>(</td>
-          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>var</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>field</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>val</em></span>&#160;)</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p>Initialize an s_string field in a structure-type variable with an initial value. </p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">var</td><td>Name of the structure variable. If it is a pointer it must be dereferenced.</td></tr>
-    <tr><td class="paramname">field</td><td>Name of the s_string field to be initialized.</td></tr>
-    <tr><td class="paramname">val</td><td>Initial value of the s_string. </td></tr>
-  </table>
-  </dd>
-</dl>
-
-</div>
-</div>
 <a id="a4bf49fb98b6bf69a1cd22546d1fc02ef" name="a4bf49fb98b6bf69a1cd22546d1fc02ef"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a4bf49fb98b6bf69a1cd22546d1fc02ef">&#9670;&#160;</a></span>global_const_s_string_c</h2>
 
@@ -680,7 +587,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>Creates a global variable of type dynamic s_string capable of holding up to <em class="arg">'<b>initialsize</b>'</em> characters at first. <em class="arg">'<b>initialsize</b>'</em> can be at most 4294967295 characters on 64-bit systems, 2147483647 characters on 32-bit systems and 32767 characters on 16-bit systems. The resulting string starts empty. Cannot be used inside a function. </p>
+<p>Creates a global variable of type dynamic s_string capable of holding up to <em class="arg">'<b>initialsize</b>'</em> characters at first. <em class="arg">'<b>initialsize</b>'</em> can be at most 4294967295 characters on 64-bit systems, 2147483646 characters on 32-bit systems and 32766 characters on 16-bit systems. The resulting string starts empty. Cannot be used inside a function. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">name</td><td>Name of the variable.</td></tr>
@@ -710,7 +617,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>Creates a global s_string variable capable of holding up to <em class="arg">'<b>maxsize</b>'</em> characters. <em class="arg">'<b>maxsize</b>'</em> can be at most 4294967295 characters on 64-bit systems, 2147483647 characters on 32-bit systems and 32767 characters on 16-bit systems. The resulting string starts empty. Cannot be used inside a function. </p>
+<p>Creates a global s_string variable capable of holding up to <em class="arg">'<b>maxsize</b>'</em> characters. <em class="arg">'<b>maxsize</b>'</em> can be at most 4294967295 characters on 64-bit systems, 2147483646 characters on 32-bit systems and 32766 characters on 16-bit systems. The resulting string starts empty. Cannot be used inside a function. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">name</td><td>Name of the variable.</td></tr>
@@ -745,7 +652,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>Creates a global array of s_string objects with <em class="arg">'<b>count</b>'</em> elements of up to <em class="arg">'<b>maxsize</b>'</em> characters. <em class="arg">'<b>maxsize</b>'</em> can be at most 4294967295 characters on 64-bit systems, 2147483647 characters on 32-bit systems and 32767 characters on 16-bit systems. The resulting strings starts empty. Cannot be used inside a function. </p>
+<p>Creates a global array of s_string objects with <em class="arg">'<b>count</b>'</em> elements of up to <em class="arg">'<b>maxsize</b>'</em> characters. <em class="arg">'<b>maxsize</b>'</em> can be at most 4294967295 characters on 64-bit systems, 2147483646 characters on 32-bit systems and 32766 characters on 16-bit systems. The resulting strings starts empty. Cannot be used inside a function. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">name</td><td>Name of the variable.</td></tr>
@@ -781,7 +688,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>Creates a global s_string variable capable of holding up to <em class="arg">'<b>maxsize</b>'</em> characters. <em class="arg">'<b>maxsize</b>'</em> can be at most 4294967295 characters on 64-bit systems, 2147483647 characters on 32-bit systems and 32767 characters on 16-bit systems. The resulting string is initialized with constant <em class="arg">'<b>val</b>'</em>. </p>
+<p>Creates a global s_string variable capable of holding up to <em class="arg">'<b>maxsize</b>'</em> characters. <em class="arg">'<b>maxsize</b>'</em> can be at most 4294967295 characters on 64-bit systems, 2147483646 characters on 32-bit systems and 32766 characters on 16-bit systems. The resulting string is initialized with constant <em class="arg">'<b>val</b>'</em>. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">name</td><td>Name of the variable.</td></tr>
@@ -812,7 +719,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>Creates a thread-safe static local or file scope variable of type s_string capable of holding up to <em class="arg">'<b>maxsize</b>'</em> characters at first. <em class="arg">'<b>maxsize</b>'</em> can be at most 4294967295 characters on 64-bit systems, 2147483647 characters on 32-bit systems and 32767 characters on 16-bit systems. The resulting string starts empty. </p>
+<p>Creates a thread-safe static local or file scope variable of type s_string capable of holding up to <em class="arg">'<b>maxsize</b>'</em> characters at first. <em class="arg">'<b>maxsize</b>'</em> can be at most 4294967295 characters on 64-bit systems, 2147483646 characters on 32-bit systems and 32766 characters on 16-bit systems. The resulting string starts empty. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">name</td><td>Name of the variable.</td></tr>
@@ -847,7 +754,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>Creates a thread-safe static local or file scope variable of type s_string capable of holding up to <em class="arg">'<b>maxsize</b>'</em> characters at first. <em class="arg">'<b>maxsize</b>'</em> can be at most 4294967295 characters on 64-bit systems, 2147483647 characters on 32-bit systems and 32767 characters on 16-bit systems. The resulting string starts with initial value <em class="arg">'<b>val</b>'</em>. </p>
+<p>Creates a thread-safe static local or file scope variable of type s_string capable of holding up to <em class="arg">'<b>maxsize</b>'</em> characters at first. <em class="arg">'<b>maxsize</b>'</em> can be at most 4294967295 characters on 64-bit systems, 2147483646 characters on 32-bit systems and 32766 characters on 16-bit systems. The resulting string starts with initial value <em class="arg">'<b>val</b>'</em>. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">name</td><td>Name of the variable.</td></tr>
@@ -866,7 +773,7 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">#define LARGE_LIMIT&#160;&#160;&#160;((1u&lt;&lt;15)-1)</td>
+          <td class="memname">#define LARGE_LIMIT&#160;&#160;&#160;((1u&lt;&lt;15)-2)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -890,7 +797,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <b>Value:</b><div class="fragment"><div class="line"><a class="code hl_function" href="s__string_8c.html#ac88dd478242394422847f60cd0d11825">s_alltrim_ec</a>( (s), 0, -1, NULL, <span class="charliteral">&#39; &#39;</span> );</div>
-<div class="ttc" id="as__string_8c_html_ac88dd478242394422847f60cd0d11825"><div class="ttname"><a href="s__string_8c.html#ac88dd478242394422847f60cd0d11825">s_alltrim_ec</a></div><div class="ttdeci">ssize_t s_alltrim_ec(s_string_t *restrict str, ssize_t start, ssize_t end, const char *restrict charset, int replacement)</div><div class="ttdoc">Trims characters from the left and the right, and removes duplicated characters from the middle of an...</div><div class="ttdef"><b>Definition</b> s_string.c:6599</div></div>
+<div class="ttc" id="as__string_8c_html_ac88dd478242394422847f60cd0d11825"><div class="ttname"><a href="s__string_8c.html#ac88dd478242394422847f60cd0d11825">s_alltrim_ec</a></div><div class="ttdeci">ssize_t s_alltrim_ec(s_string_t *restrict str, ssize_t start, ssize_t end, const char *restrict charset, int replacement)</div><div class="ttdoc">Trims characters from the left and the right, and removes duplicated characters from the middle of an...</div><div class="ttdef"><b>Definition</b> s_string.c:6729</div></div>
 </div><!-- fragment -->
 <p>Removes all spaces from the left and the right, and duplicated spaces from the middle of an s_string. </p>
 <p>Removes all spaces from the left and the right, and duplicated spaces from the middle of s_string <em class="arg">'<b>str</b>'</em>. The characters to be deleted are those recognized by the function <em class="arg">'<b>isspace</b>'</em>.</p>
@@ -956,7 +863,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <b>Value:</b><div class="fragment"><div class="line"><a class="code hl_function" href="s__string_8c.html#ae2f1decd75446197886a28ca78b0430c">s_alltrim_e</a>( (s), 0, -1, (d), 0, <span class="charliteral">&#39;\0&#39;</span> );</div>
-<div class="ttc" id="as__string_8c_html_ae2f1decd75446197886a28ca78b0430c"><div class="ttname"><a href="s__string_8c.html#ae2f1decd75446197886a28ca78b0430c">s_alltrim_e</a></div><div class="ttdeci">ssize_t s_alltrim_e(s_string_t *restrict str, ssize_t start, ssize_t end, const s_string_t *restrict charset, ssize_t csstart, int replacement)</div><div class="ttdoc">Trims characters from the left and the right, and removes duplicated characters from the middle of an...</div><div class="ttdef"><b>Definition</b> s_string.c:6473</div></div>
+<div class="ttc" id="as__string_8c_html_ae2f1decd75446197886a28ca78b0430c"><div class="ttname"><a href="s__string_8c.html#ae2f1decd75446197886a28ca78b0430c">s_alltrim_e</a></div><div class="ttdeci">ssize_t s_alltrim_e(s_string_t *restrict str, ssize_t start, ssize_t end, const s_string_t *restrict charset, ssize_t csstart, int replacement)</div><div class="ttdoc">Trims characters from the left and the right, and removes duplicated characters from the middle of an...</div><div class="ttdef"><b>Definition</b> s_string.c:6603</div></div>
 </div><!-- fragment -->
 <p>Trims characters from the left and the right, and removes duplicated characters from the middle of an s_string. </p>
 <p>Deletes contiguous sequences of characters from the s_string <em class="arg">'<b>str</b>'</em> that belong to the set defined by s_string <em class="arg">'<b></em> delim</b>', starting from the beginning towards the right and starting from the end towards the left, and also replaces sequences of multiple characters in the middle with one single character. The character to be used in the replacement is the leftmost character of the sequence.</p>
@@ -986,7 +893,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <b>Value:</b><div class="fragment"><div class="line"><a class="code hl_function" href="s__string_8c.html#ac3f0adff5020f00d318f06c4272757a2">s_ltrim_c</a>( (str), 0, NULL )</div>
-<div class="ttc" id="as__string_8c_html_ac3f0adff5020f00d318f06c4272757a2"><div class="ttname"><a href="s__string_8c.html#ac3f0adff5020f00d318f06c4272757a2">s_ltrim_c</a></div><div class="ttdeci">ssize_t s_ltrim_c(s_string_t *restrict str, ssize_t start, const char *restrict charset)</div><div class="ttdoc">Trims characters from left to right.</div><div class="ttdef"><b>Definition</b> s_string.c:6239</div></div>
+<div class="ttc" id="as__string_8c_html_ac3f0adff5020f00d318f06c4272757a2"><div class="ttname"><a href="s__string_8c.html#ac3f0adff5020f00d318f06c4272757a2">s_ltrim_c</a></div><div class="ttdeci">ssize_t s_ltrim_c(s_string_t *restrict str, ssize_t start, const char *restrict charset)</div><div class="ttdoc">Trims characters from left to right.</div><div class="ttdef"><b>Definition</b> s_string.c:6369</div></div>
 </div><!-- fragment -->
 <p>Trims spaces from the beginning of an s_string. </p>
 <pre class="fragment">           Deletes a contiguous sequence of characters from the left of
@@ -1017,7 +924,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <b>Value:</b><div class="fragment"><div class="line"><a class="code hl_function" href="s__string_8c.html#a6c1ccd9d038365fe0383eb6e9d89b64b">s_rtrim_c</a>( (str), -1, NULL )</div>
-<div class="ttc" id="as__string_8c_html_a6c1ccd9d038365fe0383eb6e9d89b64b"><div class="ttname"><a href="s__string_8c.html#a6c1ccd9d038365fe0383eb6e9d89b64b">s_rtrim_c</a></div><div class="ttdeci">ssize_t s_rtrim_c(s_string_t *restrict str, ssize_t start, const char *restrict charset)</div><div class="ttdoc">Trims characters from right to left.</div><div class="ttdef"><b>Definition</b> s_string.c:6403</div></div>
+<div class="ttc" id="as__string_8c_html_a6c1ccd9d038365fe0383eb6e9d89b64b"><div class="ttname"><a href="s__string_8c.html#a6c1ccd9d038365fe0383eb6e9d89b64b">s_rtrim_c</a></div><div class="ttdeci">ssize_t s_rtrim_c(s_string_t *restrict str, ssize_t start, const char *restrict charset)</div><div class="ttdoc">Trims characters from right to left.</div><div class="ttdef"><b>Definition</b> s_string.c:6533</div></div>
 </div><!-- fragment -->
 <p>Trims spaces from the end of an s_string. </p>
 <pre class="fragment">           Deletes a contiguous sequence of characters from the right of
@@ -1075,6 +982,133 @@ Variables</h2></td></tr>
 
 </div>
 </div>
+<a id="a5ea099e3b31a6a5a2309e66ef11aca98" name="a5ea099e3b31a6a5a2309e66ef11aca98"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5ea099e3b31a6a5a2309e66ef11aca98">&#9670;&#160;</a></span>s_string_field</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define s_string_field</td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>name</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>maxsize</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Declares a structure field of type s_string capable of holding up to <em class="arg">'<b>maxsize</b>'</em> characters. <em class="arg">'<b>maxsize</b>'</em> can be at most 4294967295 characters on 64-bit systems, 2147483646 characters on 32-bit systems and 32766 characters on 16-bit systems. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">name</td><td>Name of the field.</td></tr>
+    <tr><td class="paramname">maxsize</td><td>The maximum number of characters that the field will be able to store. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a0ef2d33750a100582c85f64b7c57c39d" name="a0ef2d33750a100582c85f64b7c57c39d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0ef2d33750a100582c85f64b7c57c39d">&#9670;&#160;</a></span>s_string_field_init</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define s_string_field_init</td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>var</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>field</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Initialize an s_string field in a structure-type variable. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">var</td><td>Name of the structure variable. If it is a pointer it must be dereferenced.</td></tr>
+    <tr><td class="paramname">field</td><td>Name of the s_string field to be initialized. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="ab121ebb5531eeb8bea961145f9a82d31" name="ab121ebb5531eeb8bea961145f9a82d31"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab121ebb5531eeb8bea961145f9a82d31">&#9670;&#160;</a></span>s_string_field_init_c</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define s_string_field_init_c</td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>var</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>field</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>val</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Initialize an s_string field in a structure-type variable with an initial value. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">var</td><td>Name of the structure variable. If it is a pointer it must be dereferenced.</td></tr>
+    <tr><td class="paramname">field</td><td>Name of the s_string field to be initialized.</td></tr>
+    <tr><td class="paramname">val</td><td>Initial value of the s_string. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="ab123a519aced1b98b00df91cb5af0559" name="ab123a519aced1b98b00df91cb5af0559"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab123a519aced1b98b00df91cb5af0559">&#9670;&#160;</a></span>s_string_field_reinit</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define s_string_field_reinit</td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>var</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>field</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Re-initialize an s_string field of a structure-type variable that was copied from another variable using functions like memcpy or similar. </p>
+<p>That is necessary because structures with s_string fields are not trivially copyable. They contain internal pointers that will still be pointing to the original variable after a byte-by-byte copy.</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">var</td><td>Name of the structure variable. If it is a pointer it must be dereferenced.</td></tr>
+    <tr><td class="paramname">field</td><td>Name of the s_string field to be initialized. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
 <a id="a56a6bbd2ae05ee9430fa7e7211ef6000" name="a56a6bbd2ae05ee9430fa7e7211ef6000"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a56a6bbd2ae05ee9430fa7e7211ef6000">&#9670;&#160;</a></span>s_strlwr</h2>
 
@@ -1090,7 +1124,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <b>Value:</b><div class="fragment"><div class="line"><a class="code hl_function" href="s__string_8c.html#a03a5844ce71b47f4937105acdf7f64cf">s_strlwr_e</a>( (s), 0, -1 )</div>
-<div class="ttc" id="as__string_8c_html_a03a5844ce71b47f4937105acdf7f64cf"><div class="ttname"><a href="s__string_8c.html#a03a5844ce71b47f4937105acdf7f64cf">s_strlwr_e</a></div><div class="ttdeci">ssize_t s_strlwr_e(s_string_t *restrict str, ssize_t start, ssize_t end)</div><div class="ttdoc">Converts uppercase letters from a portion of an s_string to lowercase.</div><div class="ttdef"><b>Definition</b> s_string.c:5957</div></div>
+<div class="ttc" id="as__string_8c_html_a03a5844ce71b47f4937105acdf7f64cf"><div class="ttname"><a href="s__string_8c.html#a03a5844ce71b47f4937105acdf7f64cf">s_strlwr_e</a></div><div class="ttdeci">ssize_t s_strlwr_e(s_string_t *restrict str, ssize_t start, ssize_t end)</div><div class="ttdoc">Converts uppercase letters from a portion of an s_string to lowercase.</div><div class="ttdef"><b>Definition</b> s_string.c:6079</div></div>
 </div><!-- fragment -->
 <p>Converts all uppercase letters from an s_string to lowercase. </p>
 <dl class="params"><dt>Parameters</dt><dd>
@@ -1118,7 +1152,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <b>Value:</b><div class="fragment"><div class="line"><a class="code hl_function" href="s__string_8c.html#a67847b98e9095b168c69822a320fc713">s_strupr_e</a>( (s), 0, -1 )</div>
-<div class="ttc" id="as__string_8c_html_a67847b98e9095b168c69822a320fc713"><div class="ttname"><a href="s__string_8c.html#a67847b98e9095b168c69822a320fc713">s_strupr_e</a></div><div class="ttdeci">ssize_t s_strupr_e(s_string_t *restrict str, ssize_t start, ssize_t end)</div><div class="ttdoc">Converts lowercase letters from a portion of an s_string to uppercase.</div><div class="ttdef"><b>Definition</b> s_string.c:6042</div></div>
+<div class="ttc" id="as__string_8c_html_a67847b98e9095b168c69822a320fc713"><div class="ttname"><a href="s__string_8c.html#a67847b98e9095b168c69822a320fc713">s_strupr_e</a></div><div class="ttdeci">ssize_t s_strupr_e(s_string_t *restrict str, ssize_t start, ssize_t end)</div><div class="ttdoc">Converts lowercase letters from a portion of an s_string to uppercase.</div><div class="ttdef"><b>Definition</b> s_string.c:6168</div></div>
 </div><!-- fragment -->
 <p>Converts all lowercase letters from an s_string to uppercase. </p>
 <dl class="params"><dt>Parameters</dt><dd>
@@ -1138,12 +1172,26 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">#define SMALL_LIMIT&#160;&#160;&#160;((1u&lt;&lt;15)-1)</td>
+          <td class="memname">#define SMALL_LIMIT&#160;&#160;&#160;((1u&lt;&lt;15)-2)</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 <p>The maximum length a small s_string can have. </p>
+
+</div>
+</div>
+<a id="ab3bd7fef0819ea39c7790dfb5e23530e" name="ab3bd7fef0819ea39c7790dfb5e23530e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab3bd7fef0819ea39c7790dfb5e23530e">&#9670;&#160;</a></span>SSIZE_T_MIN</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define SSIZE_T_MIN&#160;&#160;&#160;( (ssize_t)1 &lt;&lt; ( 8 * __SIZEOF_SIZE_T__ - 1 ))</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
 
 </div>
 </div>
@@ -1196,7 +1244,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>Creates a static local or file scope variable of type dynamic s_string capable of holding up to <em class="arg">'<b>initialsize</b>'</em> characters at first. <em class="arg">'<b>initialsize</b>'</em> can be at most 4294967295 characters on 64-bit systems, 2147483647 characters on 32-bit systems and 32767 characters on 16-bit systems. The resulting string starts empty. </p>
+<p>Creates a static local or file scope variable of type dynamic s_string capable of holding up to <em class="arg">'<b>initialsize</b>'</em> characters at first. <em class="arg">'<b>initialsize</b>'</em> can be at most 4294967295 characters on 64-bit systems, 2147483646 characters on 32-bit systems and 32766 characters on 16-bit systems. The resulting string starts empty. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">name</td><td>Name of the variable.</td></tr>
@@ -1226,7 +1274,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>Creates a static local or file scope variable of type s_string capable of holding up to <em class="arg">'<b>maxsize</b>'</em> characters. <em class="arg">'<b>maxsize</b>'</em> can be at most 4294967295 characters on 64-bit systems, 2147483647 characters on 32-bit systems and 32767 characters on 16-bit systems. The resulting string starts empty. </p>
+<p>Creates a static local or file scope variable of type s_string capable of holding up to <em class="arg">'<b>maxsize</b>'</em> characters. <em class="arg">'<b>maxsize</b>'</em> can be at most 4294967295 characters on 64-bit systems, 2147483646 characters on 32-bit systems and 32766 characters on 16-bit systems. The resulting string starts empty. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">name</td><td>Name of the variable.</td></tr>
@@ -1261,7 +1309,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>Creates a static local or file scope array of s_string objects with <em class="arg">'<b>count</b>'</em> elements of up to <em class="arg">'<b>maxsize</b>'</em> characters each. <em class="arg">'<b>maxsize</b>'</em> can be at most 4294967295 characters on 64-bit systems, 2147483647 characters on 32-bit systems and 32767 characters on 16-bit systems. The resulting strings start empty. </p>
+<p>Creates a static local or file scope array of s_string objects with <em class="arg">'<b>count</b>'</em> elements of up to <em class="arg">'<b>maxsize</b>'</em> characters each. <em class="arg">'<b>maxsize</b>'</em> can be at most 4294967295 characters on 64-bit systems, 2147483646 characters on 32-bit systems and 32766 characters on 16-bit systems. The resulting strings start empty. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">name</td><td>Name of the variable.</td></tr>
@@ -1297,7 +1345,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>Creates a static local or file scope variable of type s_string capable of holding up to <em class="arg">'<b>maxsize</b>'</em> characters. <em class="arg">'<b>maxsize</b>'</em> can be at most 4294967295 characters on 64-bit systems, 2147483647 characters on 32-bit systems and 32767 characters on 16-bit systems. The resulting string is initialized with constant <em class="arg">'<b>val</b>'</em>. </p>
+<p>Creates a static local or file scope variable of type s_string capable of holding up to <em class="arg">'<b>maxsize</b>'</em> characters. <em class="arg">'<b>maxsize</b>'</em> can be at most 4294967295 characters on 64-bit systems, 2147483646 characters on 32-bit systems and 32766 characters on 16-bit systems. The resulting string is initialized with constant <em class="arg">'<b>val</b>'</em>. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">name</td><td>Name of the variable.</td></tr>
@@ -1328,7 +1376,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>Creates a thread-safe static local or file scope variable of type s_string capable of holding up to <em class="arg">'<b>maxsize</b>'</em> characters. <em class="arg">'<b>maxsize</b>'</em> can be at most 4294967295 characters on 64-bit systems, 2147483647 characters on 32-bit systems and 32767 characters on 16-bit systems. The resulting string starts empty. </p>
+<p>Creates a thread-safe static local or file scope variable of type s_string capable of holding up to <em class="arg">'<b>maxsize</b>'</em> characters. <em class="arg">'<b>maxsize</b>'</em> can be at most 4294967295 characters on 64-bit systems, 2147483646 characters on 32-bit systems and 32766 characters on 16-bit systems. The resulting string starts empty. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">name</td><td>Name of the variable.</td></tr>
@@ -1363,7 +1411,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>Creates a thread-safe static local or file scope variable of type s_string capable of holding up to <em class="arg">'<b>maxsize</b>'</em> characters at first. <em class="arg">'<b>maxsize</b>'</em> can be at most 4294967295 characters on 64-bit systems, 2147483647 characters on 32-bit systems and 32767 characters on 16-bit systems. The resulting string starts with initial value <em class="arg">'<b>val</b>'</em>. </p>
+<p>Creates a thread-safe static local or file scope variable of type s_string capable of holding up to <em class="arg">'<b>maxsize</b>'</em> characters at first. <em class="arg">'<b>maxsize</b>'</em> can be at most 4294967295 characters on 64-bit systems, 2147483646 characters on 32-bit systems and 32766 characters on 16-bit systems. The resulting string starts with initial value <em class="arg">'<b>val</b>'</em>. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">name</td><td>Name of the variable.</td></tr>
@@ -6492,7 +6540,7 @@ Here is the caller graph for this function:</div>
 </div><div class="memdoc">
 <b>Initial value:</b><div class="fragment"><div class="line">{</div>
 <div class="line">    <span class="keywordflow">return</span> a &lt; <a class="code hl_variable" href="#a6c3a5855ef902cf2f4fdd769cb291f5a">b</a> ? a : <a class="code hl_variable" href="#a6c3a5855ef902cf2f4fdd769cb291f5a">b</a></div>
-<div class="ttc" id="as__string_8h_html_a6c3a5855ef902cf2f4fdd769cb291f5a"><div class="ttname"><a href="#a6c3a5855ef902cf2f4fdd769cb291f5a">b</a></div><div class="ttdeci">static ssize_t ssize_t b</div><div class="ttdef"><b>Definition</b> s_string.h:869</div></div>
+<div class="ttc" id="as__string_8h_html_a6c3a5855ef902cf2f4fdd769cb291f5a"><div class="ttname"><a href="#a6c3a5855ef902cf2f4fdd769cb291f5a">b</a></div><div class="ttdeci">static ssize_t ssize_t b</div><div class="ttdef"><b>Definition</b> s_string.h:907</div></div>
 </div><!-- fragment -->
 </div>
 </div>
